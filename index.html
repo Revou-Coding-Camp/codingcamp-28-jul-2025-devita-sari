@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dev StoreNime</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="logo">🛍️ Dev StoreNime</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#profile">Our Profile</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#message">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h1 id="welcome-name">Hi, Welcome to Dev StoreNime</h1>
+    <p>Toko online yang menyediakan berbagai macam merchandise anime!</p>
+    <div class="banner">[Gambar Banner 1366x478]</div>
+  </section>
+
+  <!-- Our Headquarter -->
+  <section class="headquarter">
+    <h2>Our Headquarter</h2>
+    <div class="circles">
+      <div class="circle">Jakarta</div>
+      <div class="circle">Bandung</div>
+      <div class="circle">Surabaya</div>
+    </div>
+  </section>
+
+  <!-- Our Profile -->
+  <section id="profile">
+    <h2>About Dev StoreNime</h2>
+    <img src="https://via.placeholder.com/800x300" alt="Company Banner" class="profile-banner" />
+    <p>Dev StoreNime adalah toko online terpercaya yang menjual berbagai macam merchandise anime seperti bagcharm, keychain, photocard, lanyard, boneka, dan item eksklusif lainnya.</p>
+    <h3>Vision</h3>
+    <p>Menjadi pusat merch anime terlengkap dan terpercaya di Indonesia.</p>
+    <h3>Mission</h3>
+    <ul>
+      <li>Menyediakan produk berkualitas tinggi untuk penggemar anime.</li>
+      <li>Menjangkau seluruh Indonesia dengan layanan cepat dan aman.</li>
+      <li>Mendukung kreativitas komunitas anime lokal.</li>
+    </ul>
+  </section>
+
+  <!-- Message Us -->
+  <section id="message">
+    <h2>Message Us</h2>
+    <form onsubmit="return validateForm()">
+      <label>Nama:</label><br>
+      <input type="text" id="nama" /><br>
+
+      <label>Tanggal Lahir:</label><br>
+      <input type="date" id="tanggal" /><br>
+
+      <label>Jenis Kelamin:</label><br>
+      <div class="radio-group">
+        <label><input type="radio" name="jenis" value="Laki-Laki" /> Laki-Laki</label>
+        <label><input type="radio" name="jenis" value="Perempuan" /> Perempuan</label>
+      </div><br>
+
+      <label>Pesan:</label><br>
+      <textarea id="pesan" rows="4" cols="30"></textarea><br>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div class="form-output" id="hasil-form"></div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
